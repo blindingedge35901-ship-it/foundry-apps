@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "eventId": "garden-harvest-example-0001",
+  "eventType": "gardening.harvest-recorded",
+  "createdAt": "2026-11-30T18:00:00.000Z",
+  "sourceApp": "gardening",
+  "payload": {
+    "cropName": "Roma tomatoes",
+    "cultivar": "Roma",
+    "quantity": 4,
+    "unit": "kg",
+    "harvestedOn": "2026-11-30",
+    "storageMethod": "Canned",
+    "storageLocation": "Pantry Shelf",
+    "notes": "Illustrative example only"
+  }
+}
